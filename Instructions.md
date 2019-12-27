@@ -1,0 +1,2 @@
+You can program the CANable using DFU bootloader. Use ST's Cube Programmer which you can get from here 
+https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stm32cubeprog.html
